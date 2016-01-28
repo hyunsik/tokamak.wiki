@@ -1,22 +1,22 @@
-# Language
+# 1. Language
 
-## Syntax
+## 1.1 Syntax
 
-### Declaration statements
+### 1.1.1 Declaration statements
 - [ ] Immutable value declaration
 - [ ] Mutable variable declaration
 - [ ] Function declaration
 
-### Statements and expressions
+### 1.1.2 Statements and expressions
 - [ ] Call expression
 
-## FFI (Foreign Function Interface)
+## 1.2 FFI (Foreign Function Interface) support
 - [ ] C function support
 - [ ] Python function support
 - [ ] R function support
 - [ ] Java function support
 
-## Data Types
+## 1.3 Data Types
 - [x] Primitive Types (i8, i16, i32, i64, f32, f64)
 - [ ] Clob type
 - [ ] Blob type
@@ -27,15 +27,15 @@
 - [ ] Array type
 - [ ] ADT type
 
-# Utility
+# 2. Utility
 ## REPL (Read–eval–print loop)
 - [ ] Repl program using readline
 - [ ] Auto completion support
 
-# Execution
+# 3. Execution
 
-## Tuple Representation
-### Column-oriented Chunk
+## 3.1 Tuple Representation
+### 3.1.1 Column-oriented Chunk
 - [x] Column Chunk - Raw encoding
 - [ ] Column Chunk - RLE encoding
 - [ ] Column Chunk - Bit vector encoding
@@ -44,14 +44,14 @@
 - [ ] Direct Parquet column column chunk support
 - [ ] Direct Apache Arrow column chunk support
 
-### Row-oriented Chunk
+### 3.1.2 Row-oriented Chunk
 - [ ] Row tuple representation
 
-## I/O and Scan
+## 3.2 I/O and Scan
 - [ ] Linux System Storage Recognization (from ``/sys``)
 - [ ] Async I/O Block Read
 
-## Storage support
+## 3.3 Storage support
 - [ ] Local file system
 - [ ] HDFS
 - [ ] AWS S3
