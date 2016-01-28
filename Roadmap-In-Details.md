@@ -28,7 +28,7 @@
 - [ ] ADT type
 
 # 2. Utility
-## REPL (Read–eval–print loop)
+## 2.1 REPL (Read–eval–print loop)
 - [ ] Repl program using readline
 - [ ] Auto completion support
 
