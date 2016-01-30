@@ -29,7 +29,16 @@ let y: f32 = 1.0;
 
 # Functions
 ## Defining Functions
+
+*Without return value*
 ```
-fn hello(x: Text)
+fn hello(x: i32) {
+  println("Hello!")
+}
 
+*With a single return value*
+fn pass(x: i32) : i32 { x }
 
+*With a single return value*
+fn pass(x: i32, y: i64) : (i32, i64) { (x, y) }
+```
