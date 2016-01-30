@@ -58,7 +58,7 @@ fn pass(x: i32) : i32 { x }
 ```
 fn pass(x: i32, y: i64) : (i32, i64) { (x, y) }
 ```
-```
+
 ## Calling Functions
 ```
 let x = pass(1, 2)
