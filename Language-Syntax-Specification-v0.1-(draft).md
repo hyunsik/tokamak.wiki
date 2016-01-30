@@ -17,6 +17,7 @@ let y: f32 = 1.0;
 
 # Data Types
 
+## Primitive Types
 |type|description|alias|
 |----|-----------|-----|
 |bool|...........|.....|
@@ -26,6 +27,18 @@ let y: f32 = 1.0;
 |i64 |...........|int (64bit machine)|
 |f32 |...........|float|
 |f64 |...........|double|
+
+## Collection Types
+
+*Struct*
+```
+struct Point { x: f64, y: f64 }
+```
+
+*Tuple*
+```
+let point: (f64, f64) = (1.9, 8.0);
+```
 
 # Functions
 ## Defining Functions
