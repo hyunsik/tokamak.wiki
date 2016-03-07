@@ -63,3 +63,8 @@ fn pass(x: i32, y: i64) : (i32, i64) { (x, y) }
 ```
 let x = pass(1, 2)
 ```
+
+# Package and Module
+A package is a hierarchical collection of modules. It is a single unit of code distribution. A package can be a library, a executable program, or both.
+
+A module is a collection of multiple functions and types. A single source file corresponds to a module. So, all functions and types in a single source file belong to a single module. Modules can form a hierarchical structure like a tree. Some module can have one or more sub modules. A module can be imported by another module with  ``import`` keyword.
