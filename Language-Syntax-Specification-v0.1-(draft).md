@@ -1,18 +1,28 @@
 ## Declaring Constants and Variables
-*Variable*
-```
-var x = 1;
-```
-
 *Constant*
 ```
 let y = 1;
+let point1 = (0.4, 0.7); // tuple
+let point1 = Point {x: 0.4, y: 0.7}; // struct
+```
+
+*Variable*
+```
+var x = 1;
+var point1 = (0.4, 0.7); // tuple
+var point2 = Point {x: 0.4, y: 0.7}; // struct
 ```
 
 *With type annotation*
 ```
 var x: i32 = 1;
 let y: f32 = 1.0;
+// tuple type
+let point1: (f64, f64) = (0.4, 0.7);
+
+// struct type
+struct Point {x: f64, y: f64}; 
+let point2: Point = Point {x: 0.4, 0.7};
 ```
 
 # Data Types
