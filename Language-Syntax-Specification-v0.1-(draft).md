@@ -70,6 +70,11 @@ fn pass(x: i32) : i32 { x }
 fn pass(x: i32, y: i64) : (i32, i64) { (x, y) }
 ```
 
+## Closure
+```
+let lambda = |x,z| -> x + z;
+assert_eq(3, lamda(1,2));
+```
 ## Calling Functions
 ```
 let x = pass(1, 2)
